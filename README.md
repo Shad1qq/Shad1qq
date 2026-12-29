@@ -1,5 +1,5 @@
 # 💫 About Me:
-Unity Game Developer<br>4 years expirience<br>Junior+
+Unity Game Developer<br>4 years expirience<br>
 
 
 ## 🌐 Socials:
